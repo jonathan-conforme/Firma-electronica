@@ -1,0 +1,38 @@
+@import "@fontsource-variable/inter";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --background: 0 0% 97%;           /* #F8F8F8 */
+        --foreground: 216 42% 16%;
+        --card: 0 0% 100%;
+        --card-foreground: 216 42% 16%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 216 42% 16%;
+        --primary: 216 42% 34%;           /* #324F7B */
+        --primary-foreground: 0 0% 98%;
+        --secondary: 225 36% 49%;         /* #5067AA */
+        --secondary-foreground: 0 0% 98%;
+        --muted: 216 25% 92%;
+        --muted-foreground: 216 20% 42%;
+        --accent: 218 57% 70%;            /* #86A6DE */
+        --accent-foreground: 216 42% 16%;
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 218 28% 85%;
+        --input: 218 28% 85%;
+        --ring: 216 42% 34%;
+        --radius: 0.5rem;
+    }
+
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground antialiased;
+    }
+}
